@@ -1,0 +1,170 @@
+-- ============================================================
+-- Smart Gadget Marketplace - Sample Data
+-- ============================================================
+
+-- ============================================================
+-- SELLERS (10 records)
+-- ============================================================
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'TechVision Store',     'techvision@gmail.com',      '+94711234567', '45 Galle Road, Colombo 03',           DATE '2024-01-10');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'GadgetHub Lanka',      'gadgethub@hotmail.com',     '+94722345678', '12 Kandy Road, Kadawatha',            DATE '2024-01-15');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'SmartElec Solutions',  'smartelec@yahoo.com',       '+94733456789', '78 Baseline Road, Colombo 09',        DATE '2024-02-01');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'DigiWorld PVT Ltd',    'digiworld@outlook.com',     '+94744567890', '23 Main Street, Nugegoda',            DATE '2024-02-14');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'ProTech Emporium',     'protech@protech.lk',        '+94755678901', '56 High Level Road, Maharagama',      DATE '2024-03-01');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'Alpha Electronics',    'alpha@alphaelec.com',       '+94766789012', '11 Duplication Road, Colombo 04',     DATE '2024-03-12');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'NextGen Gadgets',      'nextgen@nextgen.lk',        '+94777890123', '90 Peradeniya Road, Kandy',           DATE '2024-04-05');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'SkyTech Distributors', 'skytech@skytech.lk',        '+94788901234', '34 Ananda Coomaraswamy Maw, Col 07',  DATE '2024-04-18');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'Gadget Paradise',      'paradise@gadgetparadise.lk','+94799012345', '67 Nawala Road, Rajagiriya',          DATE '2024-05-01');
+INSERT INTO SELLERS VALUES (SEQ_SELLER.NEXTVAL, 'ZenTech Markets',      'zentech@zentech.lk',        '+94700123456', '18 Flower Road, Colombo 07',          DATE '2024-05-20');
+
+-- ============================================================
+-- CUSTOMERS (15 records)
+-- ============================================================
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Ashan Perera',      'ashan.p@gmail.com',     '+94711111001', '25 Lake Drive, Colombo 08',       DATE '2024-01-20');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Nimali Fernando',   'nimali.f@gmail.com',    '+94722222002', '10 Temple Lane, Nugegoda',        DATE '2024-01-25');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Kasun Silva',       'kasun.s@yahoo.com',     '+94733333003', '88 Maitland Crescent, Col 07',    DATE '2024-02-03');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Dilshan Jayawardena','dilshan.j@hotmail.com','+94744444004', '55 Bauddhaloka Maw, Col 04',     DATE '2024-02-15');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Tharindi Weerasinghe','tharindi.w@gmail.com','+94755555005','34 Havelock Road, Col 05',       DATE '2024-02-28');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Sampath Rajapaksha','sampath.r@gmail.com',   '+94766666006', '77 Galle Road, Wellawatte',       DATE '2024-03-08');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Hasini Bandara',    'hasini.b@yahoo.com',    '+94777777007', '12 Barnes Place, Colombo 07',     DATE '2024-03-19');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Chathura Gamage',   'chathura.g@gmail.com',  '+94788888008', '45 Kirimandala Maw, Col 05',     DATE '2024-04-01');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Kavindra Mendis',   'kavindra.m@gmail.com',  '+94799999009', '23 Park Street, Colombo 02',      DATE '2024-04-15');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Sanduni Liyanage',  'sanduni.l@hotmail.com', '+94700000010', '67 Ward Place, Colombo 07',       DATE '2024-05-02');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Ruwan Dissanayake', 'ruwan.d@gmail.com',     '+94711222011', '89 Deans Road, Colombo 10',       DATE '2024-05-14');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Priyanka Rathnayake','priyanka.r@gmail.com', '+94722333012', '14 Gregory Road, Colombo 07',     DATE '2024-05-25');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Isuru Gunawardena', 'isuru.g@yahoo.com',     '+94733444013', '56 Jawatta Road, Colombo 05',     DATE '2024-06-01');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Methmi Senanayake', 'methmi.s@gmail.com',    '+94744555014', '22 Thurstan Road, Colombo 03',    DATE '2024-06-10');
+INSERT INTO CUSTOMERS VALUES (SEQ_CUSTOMER.NEXTVAL, 'Lahiru Wickramasinghe','lahiru.w@gmail.com', '+94755666015', '38 De Saram Place, Colombo 10',   DATE '2024-06-18');
+
+-- ============================================================
+-- PRODUCTS (25 records)
+-- ============================================================
+-- Smartphones
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 1, 'Samsung Galaxy S24 Ultra',   'Smartphone',  'Latest flagship with 200MP camera, 12GB RAM, 512GB storage', 249900, 15, DATE '2024-01-15');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 2, 'Apple iPhone 15 Pro Max',    'Smartphone',  'A17 Pro chip, 48MP camera system, Titanium design, 256GB',   349900, 8,  DATE '2024-01-18');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 3, 'Google Pixel 8 Pro',         'Smartphone',  'Tensor G3 chip, 50MP main camera, 7 years of updates',       189900, 12, DATE '2024-02-05');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 4, 'OnePlus 12',                 'Smartphone',  'Snapdragon 8 Gen 3, 50MP Hasselblad camera, 100W charging',  149900, 20, DATE '2024-02-10');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 5, 'Xiaomi 14 Pro',              'Smartphone',  'Leica optics, 50MP camera, HyperOS, 6.73-inch display',      179900, 18, DATE '2024-02-20');
+-- Laptops
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 1, 'MacBook Pro 14 M3 Pro',      'Laptop',      'Apple M3 Pro chip, 18GB RAM, 512GB SSD, Liquid Retina XDR',  459900, 5,  DATE '2024-02-25');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 3, 'Dell XPS 15 9530',           'Laptop',      'Intel i9-13900H, 32GB RAM, 1TB SSD, OLED 3.5K display',     399900, 7,  DATE '2024-03-01');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 4, 'ASUS ROG Zephyrus G16',      'Laptop',      'AMD Ryzen 9, RTX 4070, 16GB RAM, 1TB SSD, 165Hz OLED',      299900, 10, DATE '2024-03-05');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 5, 'Lenovo ThinkPad X1 Carbon',  'Laptop',      'Intel i7-1365U, 16GB RAM, 512GB SSD, 14-inch IPS display',   249900, 9,  DATE '2024-03-10');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 6, 'HP Spectre x360 14',         'Laptop',      'Intel i7-1355U, 16GB RAM, 512GB SSD, 2-in-1 touchscreen',    219900, 11, DATE '2024-03-15');
+-- Tablets
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 2, 'Apple iPad Pro 12.9 M2',     'Tablet',      'M2 chip, 8GB RAM, 256GB, Liquid Retina XDR, Wi-Fi + 5G',     149900, 14, DATE '2024-03-20');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 7, 'Samsung Galaxy Tab S9 Ultra','Tablet',      '12.4-inch AMOLED, Snapdragon 8 Gen 2, 12GB RAM, 512GB',      129900, 16, DATE '2024-03-25');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 8, 'Microsoft Surface Pro 9',    'Tablet',      'Intel i7, 16GB RAM, 256GB, 13-inch PixelSense, 120Hz',        99900, 13, DATE '2024-04-01');
+-- Accessories
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 6, 'Sony WH-1000XM5',            'Headphones',  'Industry-leading noise cancelling, 30hr battery, Hi-Res Audio', 54900, 25, DATE '2024-04-05');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 9, 'Apple AirPods Pro 2nd Gen',  'Headphones',  'Active Noise Cancellation, Transparency mode, H2 chip',      39900, 30, DATE '2024-04-10');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 7, 'Logitech MX Master 3S',      'Accessories', 'Ergonomic wireless mouse, 8000 DPI, Silent clicks',          14900, 40, DATE '2024-04-15');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 8, 'Samsung 65W USB-C Charger',  'Accessories', 'PD 3.0 fast charger, dual port, travel adapter included',     4900,  50, DATE '2024-04-20');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL,10, 'Anker 20000mAh PowerCore',   'Accessories', 'Power bank, 65W PD, 2x USB-C + 1x USB-A, LCD display',        8900, 35, DATE '2024-04-25');
+-- Smart Devices
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 9, 'Apple Watch Series 9 45mm',  'Smartwatch',  'S9 chip, Always-On Retina, crash detection, ECG, GPS',       79900, 22, DATE '2024-05-01');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL,10, 'Samsung Galaxy Watch 6 Pro', 'Smartwatch',  '47mm titanium, advanced health tracking, 40hr battery',      64900, 18, DATE '2024-05-05');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 1, 'Sony PlayStation 5 Slim',    'Gaming',      'Ultra HD Blu-ray, 1TB SSD, DualSense wireless controller',   129900, 6,  DATE '2024-05-10');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 2, 'Nintendo Switch OLED',        'Gaming',      '7-inch OLED screen, 64GB storage, enhanced audio',           59900, 12, DATE '2024-05-15');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 3, 'DJI Mini 4 Pro',             'Drone',       '4K/60fps video, 34-min flight time, obstacle avoidance',     149900, 8,  DATE '2024-05-20');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 4, 'Canon EOS R50',              'Camera',      'APS-C mirrorless, 24.2MP, dual card slots, 4K video',        149900, 9,  DATE '2024-05-25');
+INSERT INTO PRODUCTS VALUES (SEQ_PRODUCT.NEXTVAL, 5, 'GoPro HERO 12 Black',        'Camera',      '5.3K video, HyperSmooth 6.0, waterproof to 10m',              69900, 15, DATE '2024-06-01');
+
+-- ============================================================
+-- ORDERS (20 records)
+-- ============================================================
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  1, DATE '2024-06-05', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  2, DATE '2024-06-06', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  3, DATE '2024-06-08', 0, 'PAID');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  4, DATE '2024-06-10', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  5, DATE '2024-06-12', 0, 'SHIPPED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  6, DATE '2024-06-14', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  7, DATE '2024-06-15', 0, 'PAID');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  8, DATE '2024-06-16', 0, 'PROCESSING');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  9, DATE '2024-06-18', 0, 'PENDING');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 10, DATE '2024-06-20', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 11, DATE '2024-07-02', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 12, DATE '2024-07-05', 0, 'PAID');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 13, DATE '2024-07-08', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 14, DATE '2024-07-10', 0, 'SHIPPED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL, 15, DATE '2024-07-12', 0, 'PENDING');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  1, DATE '2024-07-14', 0, 'DELIVERED');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  3, DATE '2024-07-16', 0, 'PAID');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  5, DATE '2024-07-18', 0, 'PROCESSING');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  7, DATE '2024-07-20', 0, 'PENDING');
+INSERT INTO ORDERS VALUES (SEQ_ORDER.NEXTVAL,  9, DATE '2024-07-22', 0, 'DELIVERED');
+
+-- ============================================================
+-- ORDER_ITEMS (30 records)
+-- ============================================================
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  1,  1, 1, 249900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  1, 17, 1,   4900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  2,  2, 1, 349900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  2, 15, 1,  39900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  3,  6, 1, 459900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  4,  3, 1, 189900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  4, 14, 1,  54900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  5,  7, 1, 399900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  6, 11, 1, 149900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  6, 16, 2,  14900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  7,  4, 1, 149900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  8,  8, 1, 299900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL,  9,  5, 1, 179900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 10, 19, 1,  79900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 10, 18, 1,   8900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 11, 21, 1, 129900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 12, 12, 1, 129900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 13,  9, 1, 249900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 13, 17, 2,   4900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 14, 20, 1,  64900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 15, 22, 1,  59900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 16,  2, 1, 349900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 16, 15, 2,  39900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 17, 23, 1, 149900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 18, 24, 1, 149900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 19, 13, 1,  99900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 20, 25, 1,  69900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 20, 16, 1,  14900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 20, 18, 2,   4900);
+INSERT INTO ORDER_ITEMS VALUES (SEQ_ORDER_ITEM.NEXTVAL, 19, 14, 1,  54900);
+
+-- Update order totals
+UPDATE ORDERS o SET TOTAL_AMOUNT = (
+  SELECT NVL(SUM(QUANTITY * UNIT_PRICE), 0) FROM ORDER_ITEMS WHERE ORDER_ID = o.ORDER_ID
+);
+
+-- ============================================================
+-- PAYMENTS (14 records for completed/paid orders)
+-- ============================================================
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  1, 254800, 'CREDIT_CARD',   'COMPLETED', DATE '2024-06-05');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  2, 389800, 'PAYPAL',         'COMPLETED', DATE '2024-06-06');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  3, 459900, 'CREDIT_CARD',   'COMPLETED', DATE '2024-06-08');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  4, 244800, 'DEBIT_CARD',    'COMPLETED', DATE '2024-06-10');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  5, 399900, 'BANK_TRANSFER', 'COMPLETED', DATE '2024-06-12');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  6, 179700, 'CREDIT_CARD',   'COMPLETED', DATE '2024-06-14');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  7, 149900, 'PAYPAL',         'COMPLETED', DATE '2024-06-15');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 10,  88800, 'CREDIT_CARD',   'COMPLETED', DATE '2024-06-20');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 11, 129900, 'DEBIT_CARD',    'COMPLETED', DATE '2024-07-02');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 12, 129900, 'PAYPAL',         'COMPLETED', DATE '2024-07-05');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 13, 259700, 'CREDIT_CARD',   'COMPLETED', DATE '2024-07-08');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 16, 429700, 'CREDIT_CARD',   'COMPLETED', DATE '2024-07-14');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL, 20,  94600, 'CASH',           'COMPLETED', DATE '2024-07-22');
+INSERT INTO PAYMENTS VALUES (SEQ_PAYMENT.NEXTVAL,  8, 299900, 'BANK_TRANSFER', 'PENDING',   DATE '2024-06-16');
+
+-- ============================================================
+-- DELIVERIES (12 records)
+-- ============================================================
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  1, '25 Lake Drive, Colombo 08',       'DELIVERED',  DATE '2024-06-06', DATE '2024-06-08');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  2, '10 Temple Lane, Nugegoda',        'DELIVERED',  DATE '2024-06-07', DATE '2024-06-09');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  3, '88 Maitland Crescent, Col 07',   'IN_TRANSIT', DATE '2024-06-09', NULL);
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  4, '55 Bauddhaloka Maw, Col 04',     'DELIVERED',  DATE '2024-06-11', DATE '2024-06-13');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  5, '34 Havelock Road, Col 05',       'SHIPPED',    DATE '2024-06-13', NULL);
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  6, '77 Galle Road, Wellawatte',      'DELIVERED',  DATE '2024-06-15', DATE '2024-06-17');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL,  7, '12 Barnes Place, Colombo 07',    'PENDING',    NULL,              NULL);
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL, 10, '67 Ward Place, Colombo 07',      'DELIVERED',  DATE '2024-06-21', DATE '2024-06-23');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL, 11, '89 Deans Road, Colombo 10',      'DELIVERED',  DATE '2024-07-03', DATE '2024-07-05');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL, 13, '56 Jawatta Road, Colombo 05',    'DELIVERED',  DATE '2024-07-09', DATE '2024-07-11');
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL, 14, '22 Thurstan Road, Colombo 03',   'SHIPPED',    DATE '2024-07-11', NULL);
+INSERT INTO DELIVERIES VALUES (SEQ_DELIVERY.NEXTVAL, 16, '25 Lake Drive, Colombo 08',      'DELIVERED',  DATE '2024-07-15', DATE '2024-07-17');
+
+COMMIT;
+PROMPT Sample data inserted successfully!
